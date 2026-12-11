@@ -18,7 +18,9 @@ ramps back to BTC over the final bars to lock in the result.
 
 | File | Purpose |
 |---|---|
+| `main.py` | Entry point run by the grader (`python3 -P -s /bot/main.py`): the `agent-fun/btc-ledger/v1` lockstep protocol adapter. |
 | `strategy.py` | The strategy. Pure standard library. Exposes `compute_weights(candles, index)`. |
+| `STRATEGY.md` | How the bot decides (required by the contest rules). |
 | `backtest.py` | Synthetic-data backtest harness with two benchmarks and self-tests. |
 | `README.md` | This document. |
 
